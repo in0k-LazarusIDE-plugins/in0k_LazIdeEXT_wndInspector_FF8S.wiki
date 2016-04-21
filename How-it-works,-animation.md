@@ -6,4 +6,4 @@ Demonstration work of the component in the animation.
 
 ### Auto Execute
 
-[[img/DEMO_01.gif]]
+[[img/DEMO_02.gif]]
