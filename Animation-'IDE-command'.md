@@ -1,9 +1,5 @@
-Demonstration work of the component in the animation.
+#### Demonstration work 
 
-### IDE command
+In this animation, you can see, the work component in mode "IDE command".
 
 [[img/DEMO_01.gif]]
-
-### Auto Execute
-
-[[img/DEMO_02.gif]]
